@@ -1,0 +1,149 @@
+MP2 · experiment 2 · per-section cap sweep
+==============================================================================
+k=3, over-fetch 18 before capping
+cap=none is the pipeline exactly as submitted
+
+==============================================================================
+q1_red_headed_league_assistant
+==============================================================================
+
+  cap=1     facts 2/5
+    sections: Holmes Investigates | Opening | The Strange Work
+    found:    Vincent Spaulding, John Clay
+
+  cap=2     facts 2/5
+    sections: Holmes Investigates | Opening | The Strange Work
+    found:    Vincent Spaulding, John Clay
+
+  cap=3     facts 2/5
+    sections: Holmes Investigates | Opening | The Strange Work
+    found:    Vincent Spaulding, John Clay
+
+  cap=none  facts 2/5
+    sections: Holmes Investigates | Opening | The Strange Work
+    found:    Vincent Spaulding, John Clay
+
+==============================================================================
+q2_speckled_band_murder_weapon
+==============================================================================
+
+  cap=1     facts 3/6
+    sections: The Death of Julia Stoner | The Explanation | Stoke Moran and Doctor Roylo
+    found:    snake, ventilator, Doctor Roylott
+
+  cap=2     facts 3/6
+    sections: The Death of Julia Stoner | The Death of Julia Stoner | The Explanation
+    found:    snake, ventilator, Doctor Roylott
+
+  cap=3     facts 1/6
+    sections: The Death of Julia Stoner | The Death of Julia Stoner | The Death of Julia Stoner
+    found:    snake
+
+  cap=none  facts 2/6
+    sections: The Death of Julia Stoner | The Death of Julia Stoner | The Death of Julia Stoner
+    found:    snake, Doctor Roylott
+
+==============================================================================
+q3_blue_carbuncle_horner_arrest
+==============================================================================
+
+  cap=1     facts 1/5
+    sections: The Theft at the Cosmopolita | The Carbuncle | James Ryder Confesses
+    found:    John Horner
+
+  cap=2     facts 3/5
+    sections: The Theft at the Cosmopolita | The Theft at the Cosmopolita | The Carbuncle
+    found:    John Horner, grate, previous conviction
+
+  cap=3     facts 3/5
+    sections: The Theft at the Cosmopolita | The Theft at the Cosmopolita | The Carbuncle
+    found:    John Horner, grate, previous conviction
+
+  cap=none  facts 3/5
+    sections: The Theft at the Cosmopolita | The Theft at the Cosmopolita | The Carbuncle
+    found:    John Horner, grate, previous conviction
+
+==============================================================================
+q4_engineers_thumb_stark_terms
+==============================================================================
+
+  cap=1     facts 2/5
+    sections: The Mysterious Engagement | Arrival at the House | Escape
+    found:    fifty guineas, hydraulic press
+
+  cap=2     facts 4/5
+    sections: The Mysterious Engagement | The Mysterious Engagement | Arrival at the House
+    found:    fifty guineas, secrecy, blinded, Eyford
+
+  cap=3     facts 4/5
+    sections: The Mysterious Engagement | The Mysterious Engagement | The Mysterious Engagement
+    found:    fifty guineas, secrecy, blinded, Eyford
+
+  cap=none  facts 4/5
+    sections: The Mysterious Engagement | The Mysterious Engagement | The Mysterious Engagement
+    found:    fifty guineas, secrecy, blinded, Eyford
+
+==============================================================================
+q5_scandal_bohemia_adler_defeats_holmes
+==============================================================================
+
+  cap=1     facts 1/5
+    sections: Irene Adler Wins | The Execution | The Smoke and Fire Plan
+    found:    smoke rocket
+
+  cap=2     facts 0/5
+    sections: Irene Adler Wins | Irene Adler Wins | The Execution
+    found:    (none)
+
+  cap=3     facts 0/5
+    sections: Irene Adler Wins | Irene Adler Wins | Irene Adler Wins
+    found:    (none)
+
+  cap=none  facts 0/5
+    sections: Irene Adler Wins | Irene Adler Wins | Irene Adler Wins
+    found:    (none)
+
+==============================================================================
+TABLE · facts recovered per question, per cap
+==============================================================================
+  question                                             cap=1     cap=2     cap=3  cap=none
+  ----------------------------------------------------------------------------------------
+  q1_red_headed_league_assistant (/5)                      2         2         2         2
+  q2_speckled_band_murder_weapon (/6)                      3         3         1         2
+  q3_blue_carbuncle_horner_arrest (/5)                     1         3         3         3
+  q4_engineers_thumb_stark_terms (/5)                      2         4         4         4
+  q5_scandal_bohemia_adler_defeats_holmes (/5)             1         0         0         0
+  ----------------------------------------------------------------------------------------
+  TOTAL                                                    9        12        10        11
+
+  Read the per-question rows, not the total. In experiment 1 the
+  total moved by one point while two questions improved and two
+  regressed — including one that became factually wrong.
+
+==============================================================================
+FULL ANSWERS AT cap=2 (for reading, not counting)
+==============================================================================
+
+q1_red_headed_league_assistant
+------------------------------------------------------------------------------
+  The assistant working at Jabez Wilson's pawnshop was Vincent Spaulding. His real identity was actually that of John Clay, a notorious criminal. This information is not explicitly stated in the provided excerpts, but it is implied through the context of the story. The excerpts mention Spaulding's characteristics and his role in the pawnshop, but do not reveal his true identity. 
+  
+  (Source: The Red-Headed League — Holmes Investigates, The Red-Headed League — The Strange Work)
+
+q2_speckled_band_murder_weapon
+------------------------------------------------------------------------------
+  Julia Stoner was killed by a snake, specifically a "speckled band," which was sent by her stepfather, Doctor Roylott. The method of her death was discovered when Sherlock Holmes observed that the bed was bolted in position, preventing Julia from moving out of the snake's range. Holmes's intervention caused the snake to return through the ventilator, revealing the method of murder. Doctor Roylott had killed Julia for her share of her mother's annuity, which would have transferred to her upon marriage. (Source: The Adventure of the Speckled Band — The Death of Julia Stoner and The Explanation)
+
+q3_blue_carbuncle_horner_arrest
+------------------------------------------------------------------------------
+  John Horner was arrested for the theft of the Countess of Morcar's blue carbuncle. Suspicion fell on him because he had been called to repair the grate in the Countess's dressing-room on the day of the theft and had a previous conviction for robbery, which led to him already being in custody. (The Adventure of the Blue Carbuncle — The Theft at the Cosmopolitan)
+
+q4_engineers_thumb_stark_terms
+------------------------------------------------------------------------------
+  Colonel Lysander Stark offered Victor Hatherley fifty guineas for a single evening's work. The conditions attached to the job were: complete secrecy, immediate travel that night, and the use of his own carriage from a country station, with the windows of the carriage blinded so Hatherley could not see the route. The work was to be done at a country house called Eyford, in Berkshire. (The Adventure of the Engineer's Thumb — The Mysterious Engagement)
+
+q5_scandal_bohemia_adler_defeats_holmes
+------------------------------------------------------------------------------
+  Irene Adler revealed the hiding place of the photograph because she recognized Sherlock Holmes in his disguises, both as a groom and as a clergyman. She had already defeated him by outsmarting his fire trick, which she was aware of from having read about it, and by following him back to Baker Street to confirm her suspicions. This cleverness allowed her to keep the photograph hidden from him. 
+  
+  (Source: A Scandal in Bohemia — Irene Adler Wins)

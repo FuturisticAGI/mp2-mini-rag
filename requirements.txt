@@ -1,0 +1,17 @@
+# MP2 · Mini-RAG — dependencies
+#
+# NOTE: the course bundle ships its own learner/requirements.txt. If you have
+# it, use that one instead — the cohort is graded against those versions.
+# This file is a working substitute with the same libraries.
+
+openai>=1.40
+qdrant-client>=1.9
+python-dotenv>=1.0
+
+# ─── Stretch only (W9 hybrid retrieval + cross-encoder rerank) ──────────
+# Uncomment if you attempt the optional Stretch. sentence-transformers
+# pulls in PyTorch and is a large download (~2 GB), so leave it commented
+# out until you actually need it.
+#
+# rank-bm25>=0.2.2
+# sentence-transformers>=3.0

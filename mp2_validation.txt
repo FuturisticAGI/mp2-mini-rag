@@ -1,0 +1,71 @@
+MP2 · Mini-RAG — validation run
+Timestamp: 2026-09-11T23:01:33
+Python:    3.10.14
+======================================================================
+openai 1.107.1 · qdrant-client 1.19.0
+Chunk target 500 chars, overlap 80, embed text-embedding-3-small, chat gpt-4o-mini
+
+──────────────────────────────────────────────────────────────────────
+STEP 1 · INGEST
+──────────────────────────────────────────────────────────────────────
+→ Loading corpus…
+  5 documents loaded
+→ Chunking…
+  01_red_headed_league.txt: 13 chunks
+  02_speckled_band.txt: 17 chunks
+  03_blue_carbuncle.txt: 14 chunks
+  04_engineers_thumb.txt: 18 chunks
+  05_scandal_in_bohemia.txt: 18 chunks
+→ Total chunks: 80
+→ Setting up Qdrant collection…
+→ Ingesting…
+  upserted 80/80 points
+
+✓ Done. Try: python mp2_rag.py ask
+
+──────────────────────────────────────────────────────────────────────
+STEP 2 · VALIDATE
+──────────────────────────────────────────────────────────────────────
+
+  Validating 2 questions from predefined_questions.jsonl…
+
+  ✓ q1_red_headed_league_assistant
+      Q: Who was the assistant working at Jabez Wilson's pawnshop, and what was his real identity?
+      Cited: 01_red_headed_league.txt
+      Expected: 01_red_headed_league.txt
+      Facts matched: 2/5
+      Latency: 2065ms
+
+  ✓ q2_speckled_band_murder_weapon
+      Q: What killed Julia Stoner at Stoke Moran, and how was the method discovered?
+      Cited: 02_speckled_band.txt
+      Expected: 02_speckled_band.txt
+      Facts matched: 1/6
+      Latency: 2239ms
+
+  Source-match: 2/2
+
+  Validating 3 questions from learner_questions.jsonl…
+
+  ✓ q3_blue_carbuncle_horner_arrest
+      Q: Who was arrested for the theft of the Countess of Morcar's blue carbuncle, and why did suspicion fall on him?
+      Cited: 03_blue_carbuncle.txt
+      Expected: 03_blue_carbuncle.txt
+      Facts matched: 3/5
+      Latency: 2101ms
+
+  ✓ q4_engineers_thumb_stark_terms
+      Q: What sum did Colonel Lysander Stark offer Victor Hatherley for a single evening's work, and what conditions did he attach to the job?
+      Cited: 04_engineers_thumb.txt
+      Expected: 04_engineers_thumb.txt
+      Facts matched: 4/5
+      Latency: 2106ms
+
+  ✓ q5_scandal_bohemia_adler_defeats_holmes
+      Q: Holmes discovered where Irene Adler hid the photograph but never recovered it. What made her reveal the hiding place, and what had she already done that defeated him?
+      Cited: 05_scandal_in_bohemia.txt
+      Expected: 05_scandal_in_bohemia.txt
+      Facts matched: 0/5
+      Latency: 2089ms
+
+  Source-match: 3/3

@@ -1,0 +1,102 @@
+MP2 · experiment 3 · variance under repetition
+==============================================================================
+3 repeats per configuration · k=3 · temperature 0.0
+cap=none is the pipeline exactly as submitted
+
+==============================================================================
+q1_red_headed_league_assistant  (/5 facts)
+==============================================================================
+
+  cap=none  facts 2  (runs: [2, 2, 2])
+    context da4a17e2 · sections: Holmes Investigates | Opening | The Strange Work
+    distinct answers across 3 identical calls: 1
+
+  cap=2     facts 2  (runs: [2, 2, 2])
+    context da4a17e2 · sections: Holmes Investigates | Opening | The Strange Work
+    distinct answers across 3 identical calls: 1
+
+==============================================================================
+q2_speckled_band_murder_weapon  (/6 facts)
+==============================================================================
+
+  cap=none  facts 1–2  (runs: [2, 2, 1])
+    context 2cac9c8d · sections: The Death of Julia Stoner | The Death of Julia Stoner | The Death of Julia Stoner
+    distinct answers across 3 identical calls: 3
+
+  cap=2     facts 3  (runs: [3, 3, 3])
+    context c76a4eb3 · sections: The Death of Julia Stoner | The Death of Julia Stoner | The Explanation
+    distinct answers across 3 identical calls: 3
+
+==============================================================================
+q3_blue_carbuncle_horner_arrest  (/5 facts)
+==============================================================================
+
+  cap=none  facts 3  (runs: [3, 3, 3])
+    context 3b7afd47 · sections: The Theft at the Cosmopoli | The Theft at the Cosmopoli | The Carbuncle
+    distinct answers across 3 identical calls: 1
+
+  cap=2     facts 3  (runs: [3, 3, 3])
+    context 3b7afd47 · sections: The Theft at the Cosmopoli | The Theft at the Cosmopoli | The Carbuncle
+    distinct answers across 3 identical calls: 1
+
+==============================================================================
+q4_engineers_thumb_stark_terms  (/5 facts)
+==============================================================================
+
+  cap=none  facts 4  (runs: [4, 4, 4])
+    context 7c8f4836 · sections: The Mysterious Engagement | The Mysterious Engagement | The Mysterious Engagement
+    distinct answers across 3 identical calls: 1
+
+  cap=2     facts 4  (runs: [4, 4, 4])
+    context a87d5211 · sections: The Mysterious Engagement | The Mysterious Engagement | Arrival at the House
+    distinct answers across 3 identical calls: 1
+
+==============================================================================
+q5_scandal_bohemia_adler_defeats_holmes  (/5 facts)
+==============================================================================
+
+  cap=none  facts 0  (runs: [0, 0, 0])
+    context 99d91a9d · sections: Irene Adler Wins | Irene Adler Wins | Irene Adler Wins
+    distinct answers across 3 identical calls: 3
+
+  cap=2     facts 0  (runs: [0, 0, 0])
+    context 7a12d9e5 · sections: Irene Adler Wins | Irene Adler Wins | The Execution
+    distinct answers across 3 identical calls: 2
+
+==============================================================================
+DETERMINISM AT temperature=0.0
+==============================================================================
+
+  4 of 10 configurations produced more than one
+  distinct answer from an identical, unchanged context.
+
+    stable  q1_red_headed_league_assistant             cap=none 1/3 distinct
+    stable  q1_red_headed_league_assistant             cap=2    1/3 distinct
+    VARIES  q2_speckled_band_murder_weapon             cap=none 3/3 distinct
+    VARIES  q2_speckled_band_murder_weapon             cap=2    3/3 distinct
+    stable  q3_blue_carbuncle_horner_arrest            cap=none 1/3 distinct
+    stable  q3_blue_carbuncle_horner_arrest            cap=2    1/3 distinct
+    stable  q4_engineers_thumb_stark_terms             cap=none 1/3 distinct
+    stable  q4_engineers_thumb_stark_terms             cap=2    1/3 distinct
+    VARIES  q5_scandal_bohemia_adler_defeats_holmes    cap=none 3/3 distinct
+    VARIES  q5_scandal_bohemia_adler_defeats_holmes    cap=2    2/3 distinct
+
+==============================================================================
+cap=2 VERSUS SUBMITTED BASELINE
+==============================================================================
+
+  question                                            baseline         cap=2
+  ------------------------------------------------------------------------
+  q1_red_headed_league_assistant                             2             2
+  q2_speckled_band_murder_weapon                     1.7 (1–2)             3
+  q3_blue_carbuncle_horner_arrest                            3             3
+  q4_engineers_thumb_stark_terms                             4             4
+  q5_scandal_bohemia_adler_defeats_holmes                    0             0
+  ------------------------------------------------------------------------
+  MEAN TOTAL                                              10.7          12.0
+
+  Difference: +1.3 facts
+  Largest within-configuration swing from repetition alone: 1
+
+  The gap exceeds the observed noise, so it is likely real —
+  though 3 repeats on 5 questions is still a small sample.

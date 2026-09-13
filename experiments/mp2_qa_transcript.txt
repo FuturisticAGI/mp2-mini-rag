@@ -1,0 +1,156 @@
+MP2 · Q&A transcript and retrieval inspection
+==============================================================================
+5 questions · k=3 · gpt-4o-mini · text-embedding-3-small
+
+==============================================================================
+q1_red_headed_league_assistant
+==============================================================================
+
+Q: Who was the assistant working at Jabez Wilson's pawnshop, and what was his real identity?
+
+RETRIEVED (in rank order):
+  1. [0.5352] 01_red_headed_league.txt
+     section: Holmes Investigates
+     opens:   Holmes asks Wilson about his pawnshop assistant. Spaulding, Wilson says, is small, quick, and clever…
+  2. [0.5326] 01_red_headed_league.txt
+     section: Opening
+     opens:   Mr Jabez Wilson is a pawnbroker who runs a small shop near Coburg Square in London. He is a stout, f…
+  3. [0.5306] 01_red_headed_league.txt
+     section: The Strange Work
+     opens:   Wilson's duty was strange in the extreme. Each morning from ten o'clock to two, he was to sit in the…
+
+ANSWER (2470ms):
+  The assistant working at Jabez Wilson's pawnshop was Vincent Spaulding. His real identity was actually that of John Clay, a notorious criminal. This information is not explicitly stated in the provided excerpts, but it is implied through the context of the story. The excerpts mention Spaulding's characteristics and his role in the pawnshop, but do not reveal his true identity. 
+  
+  (Source: The Red-Headed League — Holmes Investigates, The Red-Headed League — The Strange Work)
+
+FACTS: 2/5
+  found:   Vincent Spaulding, John Clay
+  missing: thief, wanted for murder, theft, smashing and forgery, white patches on his trouser knees
+
+SOURCE-MATCH: PASS (expected 01_red_headed_league.txt)
+
+==============================================================================
+q2_speckled_band_murder_weapon
+==============================================================================
+
+Q: What killed Julia Stoner at Stoke Moran, and how was the method discovered?
+
+RETRIEVED (in rank order):
+  1. [0.5226] 02_speckled_band.txt
+     section: The Death of Julia Stoner
+     opens:   Helen! It was the band! The speckled band!" Julia collapsed in the corridor and died within minutes,…
+  2. [0.5203] 02_speckled_band.txt
+     section: The Death of Julia Stoner
+     opens:   Helen had a twin sister, Julia, who died two years before Helen's visit to Baker Street. At the time…
+  3. [0.4859] 02_speckled_band.txt
+     section: The Death of Julia Stoner
+     opens:   Several nights before her death, Julia had complained to Helen of hearing a low whistle in the early…
+
+ANSWER (2342ms):
+  Julia Stoner was killed by a snake, referred to as "the speckled band." The method of her death was discovered through her final words, where she exclaimed, "Oh, my God! Helen! It was the band!" This indicated that the cause of her death was related to the snake, which was later revealed to be used by her stepfather, Doctor Roylott, as a murder weapon. The coroner could find no other cause of death, as there were no signs of poison, wounds, or struggle, and the room was locked from the inside (The Adventure of the Speckled Band — The Death of Julia Stoner).
+
+FACTS: 2/6
+  found:   snake, Doctor Roylott
+  missing: swamp adder, ventilator, bell-rope, trained the snake
+
+SOURCE-MATCH: PASS (expected 02_speckled_band.txt)
+
+==============================================================================
+q3_blue_carbuncle_horner_arrest
+==============================================================================
+
+Q: Who was arrested for the theft of the Countess of Morcar's blue carbuncle, and why did suspicion fall on him?
+
+RETRIEVED (in rank order):
+  1. [0.6882] 03_blue_carbuncle.txt
+     section: The Theft at the Cosmopolitan
+     opens:   The newspapers had been full of the theft. The Countess of Morcar's blue carbuncle, a gem of unusual…
+  2. [0.6505] 03_blue_carbuncle.txt
+     section: The Theft at the Cosmopolitan
+     opens:   Suspicion had fallen on John Horner, a plumber who had been called to repair the grate in the Counte…
+  3. [0.5612] 03_blue_carbuncle.txt
+     section: The Carbuncle
+     opens:   While Peterson and his wife were preparing the goose for the table, his wife found, embedded in the …
+
+ANSWER (2350ms):
+  John Horner was arrested for the theft of the Countess of Morcar's blue carbuncle. Suspicion fell on him because he had been called to repair the grate in the Countess's dressing-room on the day of the theft and had a previous conviction for robbery, which led to him already being in custody. (The Adventure of the Blue Carbuncle — The Theft at the Cosmopolitan)
+
+FACTS: 3/5
+  found:   John Horner, grate, previous conviction
+  missing: plumber, Hotel Cosmopolitan
+
+SOURCE-MATCH: PASS (expected 03_blue_carbuncle.txt)
+
+==============================================================================
+q4_engineers_thumb_stark_terms
+==============================================================================
+
+Q: What sum did Colonel Lysander Stark offer Victor Hatherley for a single evening's work, and what conditions did he attach to the job?
+
+RETRIEVED (in rank order):
+  1. [0.5482] 04_engineers_thumb.txt
+     section: The Mysterious Engagement
+     opens:   Hatherley told Holmes the following. The previous afternoon, a client had called at his consulting r…
+  2. [0.4840] 04_engineers_thumb.txt
+     section: The Mysterious Engagement
+     opens:   The press, he said, had developed a leak, and he wished Hatherley to inspect it and recommend repair…
+  3. [0.4783] 04_engineers_thumb.txt
+     section: The Mysterious Engagement
+     opens:   The work was to be done at a country house called Eyford, in Berkshire. The unusual terms, and the u…
+
+ANSWER (2987ms):
+  Colonel Lysander Stark offered Victor Hatherley fifty guineas for a single evening's work. The conditions attached to the job were: complete secrecy, immediate travel that night, and the use of Stark's own carriage from a country station, with the windows of the carriage blinded so Hatherley could not see the route. The work was to be done at a country house called Eyford, in Berkshire. (The Adventure of the Engineer's Thumb — The Mysterious Engagement)
+
+FACTS: 4/5
+  found:   fifty guineas, secrecy, blinded, Eyford
+  missing: hydraulic press
+
+SOURCE-MATCH: PASS (expected 04_engineers_thumb.txt)
+
+==============================================================================
+q5_scandal_bohemia_adler_defeats_holmes
+==============================================================================
+
+Q: Holmes discovered where Irene Adler hid the photograph but never recovered it. What made her reveal the hiding place, and what had she already done that defeated him?
+
+RETRIEVED (in rank order):
+  1. [0.7162] 05_scandal_in_bohemia.txt
+     section: Irene Adler Wins
+     opens:   The photograph is gone. In its place is a photograph of Irene Adler alone, in evening dress, and a l…
+  2. [0.6850] 05_scandal_in_bohemia.txt
+     section: Irene Adler Wins
+     opens:   She kept the photograph only as a safeguard in case the King ever tried to harm her or her husband. …
+  3. [0.6780] 05_scandal_in_bohemia.txt
+     section: Irene Adler Wins
+     opens:   She had followed Holmes back to Baker Street to make absolutely certain. She had then resolved on in…
+
+ANSWER (3247ms):
+  Irene Adler revealed the hiding place of the photograph because she had recognized Sherlock Holmes in his various disguises, including his groom disguise and later as a clergyman. She had followed him back to Baker Street to confirm her suspicions. This recognition and her subsequent actions defeated Holmes, as she had already taken the photograph with her when she resolved to flee with her husband, whom she had married that very afternoon. She kept the photograph as a safeguard but promised the King she would never use it against him, prioritizing her husband's love over the King's threats (A Scandal in Bohemia — Irene Adler Wins).
+
+FACTS: 0/5
+  missing: smoke rocket, sliding panel, bell-pull, five-fifteen, Charing Cross
+
+SOURCE-MATCH: PASS (expected 05_scandal_in_bohemia.txt)
+
+
+==============================================================================
+K-SWEEP · q5_scandal_bohemia_adler_defeats_holmes (weakest fact recovery: 0%)
+==============================================================================
+
+If the missing facts appear as k grows, the answer chunk existed
+but was ranked too low — a retrieval failure. If they never appear,
+the model is simply paraphrasing and retrieval was fine.
+
+------------------------------------------------------------------------------
+k=3 · facts 0/5 · 2391ms
+  sections: Irene Adler Wins, Irene Adler Wins, Irene Adler Wins
+  answer:   Irene Adler revealed the hiding place of the photograph because she recognized Sherlock Holmes in his disguises, both as a groom and as a clergyman. She had followed him back to Baker Street to confirm her suspicions. This recognition and her subsequent actions defeated Holmes, as she had already ta…
+------------------------------------------------------------------------------
+k=5 · facts 0/5 · 2485ms
+  sections: Irene Adler Wins, Irene Adler Wins, Irene Adler Wins, Irene Adler Wins, The Execution
+  answer:   Irene Adler revealed the hiding place of the photograph because she recognized Sherlock Holmes in his disguises, both as a groom and as a clergyman. She had followed him back to Baker Street to confirm her suspicions. This cleverness defeated Holmes because she had already taken the photograph with …
+------------------------------------------------------------------------------
+k=8 · facts 0/5 · 2125ms
+  sections: Irene Adler Wins, Irene Adler Wins, Irene Adler Wins, Irene Adler Wins, The Execution, Irene Adler Wins, The Smoke and Fire Plan, Holmes Disguises Himself
+  answer:   Irene Adler revealed the hiding place of the photograph because she recognized Sherlock Holmes in his various disguises, including as a clergyman, and she had followed him back to Baker Street to confirm her suspicions. This recognition and her subsequent actions led her to prepare for an instant fl…
